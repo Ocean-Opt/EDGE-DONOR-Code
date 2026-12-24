@@ -1,0 +1,28 @@
+# Recreated results, local dependencies and private inputs
+/generated/
+/local/
+/authorized/
+/private_data/
+/private_replay/
+/audit_only/
+/results_local/
+input_data/
+*.mex*
+*.mat
+!/data/search_history.mat
+
+# MATLAB and editor files
+*.asv
+*.autosave
+*.m~
+*.log
+*.zip
+*.prj.user
+.matlab/
+.vscode/
+.idea/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
